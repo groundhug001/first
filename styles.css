@@ -1,0 +1,165 @@
+/* 全域樣式 */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1080px, 90%);
+  margin: 0 auto;
+}
+
+.site-header {
+  padding: 3rem 0 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #4f46e5 0%, #2563eb 100%);
+  color: #fff;
+}
+
+.site-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+}
+
+.site-header p {
+  margin: 0;
+  font-size: 1.05rem;
+  opacity: 0.95;
+}
+
+main {
+  padding: 2rem 0 3rem;
+}
+
+.intro-card,
+.info-box {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.intro-card h2,
+.info-box h3 {
+  margin-top: 0;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem 1.5rem;
+  background: #2563eb;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover,
+button:focus-visible {
+  transform: translateY(-1px);
+  background: #1d4ed8;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.25);
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 3px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 120px;
+  border: 1px solid #d1d5db;
+  border-radius: 0.85rem;
+  padding: 1rem;
+  font: inherit;
+  resize: vertical;
+  margin-bottom: 1rem;
+}
+
+.translator-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.translation-result,
+.root-analysis {
+  background: #f8fafc;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  margin-top: 1rem;
+  border: 1px solid #e5e7eb;
+}
+
+.translation-result h3,
+.root-analysis h3 {
+  margin-top: 0;
+}
+
+.translation-result p,
+.root-analysis p,
+.root-analysis li {
+  margin: 0.75rem 0 0;
+  line-height: 1.75;
+}
+
+.root-analysis ul {
+  padding-left: 1.2rem;
+  margin: 0.75rem 0 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.info-box p {
+  margin: 0.75rem 0 0;
+  line-height: 1.75;
+}
+
+.site-footer {
+  padding: 1.5rem 0 2.5rem;
+  text-align: center;
+  color: #6b7280;
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    padding: 2.5rem 0 1.5rem;
+  }
+
+  .intro-card,
+  .info-box {
+    padding: 1.5rem;
+  }
+}

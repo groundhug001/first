@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>靜態前端網站</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>英文翻譯與字根分析</h1>
+      <p>純 HTML、CSS、JavaScript，無任何框架</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro-card">
+      <h2>歡迎</h2>
+      <p>輸入英文後，網站會嘗試翻譯成中文並分析單字字根。</p>
+    </section>
+
+    <section class="translator-card">
+      <h2>輸入英文</h2>
+      <label for="englishInput" class="sr-only">英文文字</label>
+      <textarea id="englishInput" rows="4" placeholder="Enter English text here..."></textarea>
+      <button id="translateButton">翻譯並分析字根</button>
+      <div class="translation-result" id="translationResult" aria-live="polite"></div>
+      <div class="root-analysis" id="rootAnalysis" aria-live="polite"></div>
+    </section>
+
+    <section class="info-box" id="resultBox" aria-live="polite">
+      <h3>提示</h3>
+      <p>這裡會顯示翻譯或其他互動訊息。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 你的名字。純前端示範網站。</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
